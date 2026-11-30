@@ -11,7 +11,7 @@
   "circuit_rounds": 1,
   "class_lesson": {
     "participants": 4,
-    "title": "Calisthenics — verticale e spinta in pike — 30 novembre 2026",
+    "title": "Calisthenics — verticale e spinta — 30 novembre 2026",
     "blocks": [
       {
         "type": "interval",
@@ -54,7 +54,7 @@
         "type": "free",
         "seconds": 360,
         "title": "Forza — spiegazione e prove, 6′",
-        "target": "Quattro postazioni, una persona ciascuna: basta un set di attrezzi per postazione. Assegna la variante dopo le prime prove, secondo controllo e capacità. Tre serie sulla stessa postazione prima di ruotare; completate ripetizioni o tenuta, recupera fino al segnale.\n• P1 — Ring row: 6–8 ripetizioni, discesa controllata di 3 s. Più verticali per facilitare, più orizzontali per aumentare la difficoltà. Breve fermo in chiusura; circa due ripetizioni di margine.\n• P2 — Piegamento in pike: 4–6 ripetizioni, discesa di 2 s. Bacino alto, la testa scende davanti alle mani, gomiti indietro e non aperti. Piedi a terra; piedi su rialzo basso solo per chi controlla la discesa.\n• P3 — Stacco rumeno una gamba: 3–4 ripetizioni per lato, discesa di 2–3 s, mano al muro se serve; manubrio leggero solo se stabile. Alternativa: stacco rumeno con manubri a due gambe, 8–10 ripetizioni. Schiena lunga, bacino indietro.\n• P4 — Appoggio e compressione: appoggio alle parallele 10–20 s, piedi assistiti se necessario; tuck L-sit 15–20 s per chi lo controlla. Gomiti distesi e spinta verso il basso.\nTimer: 10 s preparati una sola volta; per postazione 40 s lavoro / 40 s recupero due volte, poi 40 s lavoro / 60 s cambio. Anche dopo la quarta postazione sono previsti 60 s. Rotazione P1 → P2 → P3 → P4 → P1."
+        "target": "Quattro postazioni, una persona ciascuna: basta un set di attrezzi per postazione. Assegna la variante dopo le prime prove, secondo controllo e capacità. Tre serie sulla stessa postazione prima di ruotare; completate ripetizioni o tenuta, recupera fino al segnale.\n• P1 — Ring row: 6–8 ripetizioni, discesa controllata di 3 s. Più verticali per facilitare, più orizzontali per aumentare la difficoltà. Breve fermo in chiusura; circa due ripetizioni di margine.\n• P2 — Piegamenti su rialzo + scrollate in pike: 5–6 piegamenti con discesa di 3 s, poi 3–4 scrollate in pike nello stesso lavoro. Piegamenti: corpo allineato, gomiti vicini al corpo; rialzo più alto per facilitare, più basso per aumentare. Scrollate: piedi a terra, gomiti distesi, spingi il pavimento e solleva il corpo solo con le spalle.\n• P3 — Stacco rumeno una gamba: 3–4 ripetizioni per lato, discesa di 2–3 s, mano al muro se serve; manubrio leggero solo se stabile. Alternativa: stacco rumeno con manubri a due gambe, 8–10 ripetizioni. Schiena lunga, bacino indietro.\n• P4 — Appoggio e compressione: appoggio alle parallele 10–20 s, piedi assistiti se necessario; tuck L-sit 15–20 s per chi lo controlla. Gomiti distesi e spinta verso il basso.\nTimer: 10 s preparati una sola volta; per postazione 40 s lavoro / 40 s recupero due volte, poi 40 s lavoro / 60 s cambio. Anche dopo la quarta postazione sono previsti 60 s. Rotazione P1 → P2 → P3 → P4 → P1."
       },
       {
         "type": "free",
@@ -75,7 +75,7 @@
           },
           {
             "size": 1,
-            "exercise": "Piegamento in pike"
+            "exercise": "Piegamenti su rialzo + scrollate in pike"
           },
           {
             "size": 1,
