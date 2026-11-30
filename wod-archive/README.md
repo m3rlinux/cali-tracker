@@ -19,6 +19,8 @@ Questo archivio conserva le **scalette Classe** nell'ordine in cui sono state cr
 
 | 9 | [Forza e controllo, 8 partecipanti](009-classe-8-2026-11-25.json) | Prevista per 2026-11-25; svolgimento da confermare | Classe eterogenea: verticale scalabile, ring row confermato, piegamenti, appoggi/tuck L-sit e gambe con varianti. Descrizione unica in italiano; tre serie 40/40 e cambio finale 60 s. Blocco centrale 25′30″; flow finale di mobilità 20/10. Totale 55′50″. Nessun progresso individuale presunto. |
 
+| 10 | [Verticale e spinta in pike, 4 partecipanti](010-classe-4-2026-11-30.json) | Prevista per 2026-11-30; svolgimento da confermare | Piccolo gruppo, una persona per postazione. Verticale tutti insieme senza turni, camminata al muro opzionale. Ring row, piegamento in pike, stacco rumeno una gamba, appoggio/tuck L-sit; tre serie 40/40, cambio 60 s, briefing 6′. Prove personali e ripasso del flow del 25 novembre. Totale 53′50″. Nessun progresso individuale presunto. |
+
 ## Quando si progetta una nuova lezione
 
 1. Leggere questo indice e le scalette JSON nell'ordine indicato. Confrontare schemi motori, difficoltà, esercizi, tempi, gruppi e finale; proporre continuità e una variazione gestibile.

@@ -1,0 +1,155 @@
+{
+  "metadata": {
+    "sequence": 10,
+    "status": "planned",
+    "planned_for": "2026-11-30",
+    "performed_on": null,
+    "source": "Proposta per la classe di stasera con 4 partecipanti; da confermare con il coach",
+    "coach_feedback": null,
+    "attendance_variants": {
+      "4": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "5": [
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    "progression_note": "Continuità con verticale scalabile, ring row, appoggio/tuck L-sit e prove personali delle lezioni 8 e 9. Variazioni: piegamento in pike al posto dei piegamenti (spinta verticale collegata alla verticale) e stacco rumeno una gamba al posto di squat/pistol, per riprendere la catena posteriore dopo due lezioni con gambe a dominanza di ginocchio. Camminata al muro come opzione nella verticale. Flow di mobilità del 25 novembre ripreso come ripasso. Nessuna capacità individuale o presenza precedente presunta.",
+    "coach_notes": [
+      "Quattro partecipanti, una persona per postazione: basta un set di attrezzi per stazione (anelli/TRX, rialzo basso, manubrio leggero, parallele).",
+      "Verticale tutti insieme senza turni: quattro prove, il coach segue una persona diversa a ogni prova.",
+      "Briefing forza ridotto a 6 minuti per il gruppo piccolo.",
+      "Rotazione P1 → P2 → P3 → P4 → P1: piegamento in pike e appoggio non sono mai consecutivi.",
+      "Blocco centrale 23 minuti e 30 secondi: 6 minuti di spiegazione, 10 s preparati, 12 serie da 40 s, 8 recuperi da 40 s, 4 cambi da 60 s.",
+      "Con 5 presenti: participants 5 e size 2 alla postazione ring row (due anelli/TRX).",
+      "Totale 53 minuti e 50 secondi."
+    ]
+  },
+  "class_lesson": {
+    "participants": 4,
+    "title": "Calisthenics — verticale e spinta in pike — 30 novembre 2026",
+    "blocks": [
+      {
+        "type": "interval",
+        "rounds": 2,
+        "work": 20,
+        "rest": 10,
+        "title": "Riscaldamento — 6′",
+        "exercises": [
+          "Mobilità polsi",
+          "Mobilità spalle",
+          "Scapular push-up",
+          "Squat",
+          "Hip hinge",
+          "Quadrupedia ↔ pike"
+        ]
+      },
+      {
+        "type": "free",
+        "seconds": 120,
+        "title": "Verticale — spiegazione e prove",
+        "target": "In quattro ognuno ha il proprio rialzo o il proprio tratto di muro: si lavora tutti insieme, senza turni. Pike a terra per il primo approccio; piedi su rialzo se la posizione è controllabile. Chi tiene il pike su rialzo con gomiti distesi prova la camminata al muro: dalla plank con i piedi contro il muro, sali con i piedi e avvicina le mani di due o tre passi; fermo 5 s dove la posizione è solida, poi scendi allo stesso modo. Chi ha esperienza fa 1–2 kick-up al muro con discesa controllata. Spingi il pavimento, gomiti distesi."
+      },
+      {
+        "type": "free",
+        "seconds": 10,
+        "title": "Preparati"
+      },
+      {
+        "type": "interval",
+        "rounds": 4,
+        "work": 30,
+        "rest": 60,
+        "title": "Verticale — quattro prove",
+        "exercises": [
+          "Pike 15–25 s, camminata al muro 5–10 s oppure 1–2 kick-up controllati"
+        ],
+        "target": "Tutti insieme, ciascuno al proprio posto: una prova breve nei 30 s, poi 60 s di recupero. Non serve mantenere la posizione per tutto il tempo. A ogni prova il coach segue da vicino una persona diversa: in quattro prove vede tutti e dà una correzione a testa. Passa alla variante successiva solo se la precedente è controllata."
+      },
+      {
+        "type": "free",
+        "seconds": 360,
+        "title": "Forza — spiegazione e prove, 6′",
+        "target": "Quattro postazioni, una persona ciascuna: basta un set di attrezzi per postazione. Assegna la variante dopo le prime prove, secondo controllo e capacità. Tre serie sulla stessa postazione prima di ruotare; completate ripetizioni o tenuta, recupera fino al segnale.\n• P1 — Ring row: 6–8 ripetizioni, discesa controllata di 3 s. Più verticali per facilitare, più orizzontali per aumentare la difficoltà. Breve fermo in chiusura; circa due ripetizioni di margine.\n• P2 — Piegamento in pike: 4–6 ripetizioni, discesa di 2 s. Bacino alto, la testa scende davanti alle mani, gomiti indietro e non aperti. Piedi a terra; piedi su rialzo basso solo per chi controlla la discesa.\n• P3 — Stacco rumeno una gamba: 3–4 ripetizioni per lato, discesa di 2–3 s, mano al muro se serve; manubrio leggero solo se stabile. Alternativa: stacco rumeno con manubri a due gambe, 8–10 ripetizioni. Schiena lunga, bacino indietro.\n• P4 — Appoggio e compressione: appoggio alle parallele 10–20 s, piedi assistiti se necessario; tuck L-sit 15–20 s per chi lo controlla. Gomiti distesi e spinta verso il basso.\nTimer: 10 s preparati una sola volta; per postazione 40 s lavoro / 40 s recupero due volte, poi 40 s lavoro / 60 s cambio. Anche dopo la quarta postazione sono previsti 60 s. Rotazione P1 → P2 → P3 → P4 → P1."
+      },
+      {
+        "type": "free",
+        "seconds": 10,
+        "title": "Preparati"
+      },
+      {
+        "type": "groups",
+        "sets": 3,
+        "work": 40,
+        "rest": 40,
+        "change_time": 60,
+        "title": "Forza — 4 postazioni × 3 serie",
+        "groups": [
+          {
+            "size": 1,
+            "exercise": "Ring row"
+          },
+          {
+            "size": 1,
+            "exercise": "Piegamento in pike"
+          },
+          {
+            "size": 1,
+            "exercise": "Stacco rumeno una gamba / a due gambe"
+          },
+          {
+            "size": 1,
+            "exercise": "Appoggio parallele / tuck L-sit"
+          }
+        ]
+      },
+      {
+        "type": "free",
+        "seconds": 60,
+        "title": "Cambio finale — prepara le prove personali"
+      },
+      {
+        "type": "free",
+        "seconds": 300,
+        "title": "Una piccola conquista — prove personali",
+        "target": "Ognuno sceglie con il coach una skill: verticale, nella variante della prima parte, oppure appoggio/tuck L-sit. Due prove brevi, con recupero tra i tentativi. In quattro il coach osserva ciascuno per circa un minuto e assegna una sola correzione concreta: spinta del pavimento, gomiti distesi o spalle lontane dalle orecchie in appoggio. Cerca più controllo nella stessa variante."
+      },
+      {
+        "type": "free",
+        "seconds": 120,
+        "title": "Finale — ripasso del flow",
+        "target": "Stesso flow del 25 novembre: chi non c'era lo impara ora. Mostra una sequenza breve: Dalla quadrupedia, porta il bacino verso i talloni mantenendo le mani ferme e il dorso dei piedi appoggiato, ritorna, appoggia l'avampiede e vai a cane a faccia in giù. Da in piedi, affondo dietro, stendi la gamba avanti e con le mani premi sulla coscia, torna su e cambia gamba. Da quadrupedia sui pugni, stendi il dorso della mano e fletti il gomito il necessario per sentire lo stretch dell'avambraccio, ritorna e una mano dietro l'altra scivoli giù fino a toccare con la spalla. Ritorna e ripeti tutto dall'altro lato. Due table taps seguiti da un active table: spalle retratte."
+      },
+      {
+        "type": "free",
+        "seconds": 10,
+        "title": "Preparati"
+      },
+      {
+        "type": "interval",
+        "rounds": 3,
+        "work": 20,
+        "rest": 10,
+        "title": "Flow tutti insieme",
+        "exercises": [
+          "1. Bacino ai talloni + cane a faccia in giù",
+          "2. Affondo dietro + stretch gamba avanti",
+          "3. Piegamento sui polsi + Rotazione toracica (braccio sotto)",
+          "4. Table taps + Tavolino attivo (bacino su e spalle extra-ruotate)"
+        ]
+      },
+      {
+        "type": "free",
+        "seconds": 180,
+        "title": "Defaticamento — 3′",
+        "target": "Camminata, mobilità toracica e delle anche, respirazione tranquilla."
+      }
+    ]
+  }
+}
