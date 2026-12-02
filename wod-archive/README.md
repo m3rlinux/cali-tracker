@@ -21,6 +21,8 @@ Questo archivio conserva le **scalette Classe** nell'ordine in cui sono state cr
 
 | 10 | [Verticale e spinta, 4 partecipanti](010-classe-4-2026-11-30.json) | Prevista per 2026-11-30; svolgimento da confermare | Piccolo gruppo, una persona per postazione. Verticale tutti insieme senza turni, camminata al muro opzionale. Ring row, piegamenti su rialzo con discesa di 3 s e scrollate in pike, stacco rumeno una gamba, appoggio/tuck L-sit; tre serie 40/40, cambio 60 s, briefing 6′. Piegamento in pike rinviato: il gruppo non chiude ancora i piegamenti completi. Prove personali e ripasso del flow del 25 novembre. Totale 53′50″. Nessun progresso individuale presunto. |
 
+| 11 | [Linea del corpo, 9 partecipanti](011-classe-9-2026-12-02.json) | Prevista per 2026-12-02; svolgimento da confermare | Tre coppie e un terzetto, quattro postazioni da tre posti: nessuna alternanza, come chiesto dal coach. Verticale tutti insieme, ciascuno al proprio posto, con 3–4 scrollate in pike e tenuta. Ring row sui tre anelli, piegamenti su plyobox con discesa di 3 s, hollow raccolto/dead bug al posto di appoggio/tuck L-sit, split squat/squat al box; tre serie 40/40, cambio 60 s, briefing 8′. Prove personali su verticale o piegamenti; ripasso del flow del 25 novembre. Totale 54′50″. Nessun progresso individuale presunto. |
+
 ## Quando si progetta una nuova lezione
 
 1. Leggere questo indice e le scalette JSON nell'ordine indicato. Confrontare schemi motori, difficoltà, esercizi, tempi, gruppi e finale; proporre continuità e una variazione gestibile.

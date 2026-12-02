@@ -10,8 +10,8 @@
   "force_values": true,
   "circuit_rounds": 1,
   "class_lesson": {
-    "participants": 4,
-    "title": "Calisthenics — verticale e spinta — 30 novembre 2026",
+    "participants": 9,
+    "title": "Calisthenics — linea del corpo — 2 dicembre 2026",
     "blocks": [
       {
         "type": "interval",
@@ -24,7 +24,7 @@
           "Mobilità spalle",
           "Scapular push-up",
           "Squat",
-          "Hip hinge",
+          "Affondi alternati",
           "Quadrupedia ↔ pike"
         ]
       },
@@ -32,7 +32,7 @@
         "type": "free",
         "seconds": 120,
         "title": "Verticale — spiegazione e prove",
-        "target": "In quattro ognuno ha il proprio rialzo o il proprio tratto di muro: si lavora tutti insieme, senza turni. Pike a terra per il primo approccio; piedi su rialzo se la posizione è controllabile. Chi tiene il pike su rialzo con gomiti distesi prova la camminata al muro: dalla plank con i piedi contro il muro, sali con i piedi e avvicina le mani di due o tre passi; fermo 5 s dove la posizione è solida, poi scendi allo stesso modo. Chi ha esperienza fa 1–2 kick-up al muro con discesa controllata. Spingi il pavimento, gomiti distesi."
+        "target": "Tutti insieme, ciascuno al proprio posto: nessun turno. Pike a terra per il primo approccio; piedi su plyobox (quattro posti) se la posizione è controllabile. In pike fai 3–4 scrollate a gomiti distesi, spingendo il pavimento e sollevando il corpo solo con le spalle, poi resta in tenuta. Chi ha esperienza fa 1–2 kick-up al muro con discesa controllata. Assegna i posti."
       },
       {
         "type": "free",
@@ -46,15 +46,15 @@
         "rest": 60,
         "title": "Verticale — quattro prove",
         "exercises": [
-          "Pike 15–25 s, camminata al muro 5–10 s oppure 1–2 kick-up controllati"
+          "Pike: 3–4 scrollate + tenuta 10–15 s, oppure 1–2 kick-up controllati"
         ],
-        "target": "Tutti insieme, ciascuno al proprio posto: una prova breve nei 30 s, poi 60 s di recupero. Non serve mantenere la posizione per tutto il tempo. A ogni prova il coach segue da vicino una persona diversa: in quattro prove vede tutti e dà una correzione a testa. Passa alla variante successiva solo se la precedente è controllata."
+        "target": "Tutti insieme, ciascuno al proprio posto: una prova breve nei 30 s, poi 60 s di recupero. Non serve mantenere la posizione per tutto il tempo. A ogni prova il coach segue da vicino due o tre persone diverse: in quattro prove vede tutti e dà una correzione a testa. Passa alla variante successiva solo se la precedente è controllata."
       },
       {
         "type": "free",
-        "seconds": 360,
-        "title": "Forza — spiegazione e prove, 6′",
-        "target": "Quattro postazioni, una persona ciascuna: basta un set di attrezzi per postazione. Assegna la variante dopo le prime prove, secondo controllo e capacità. Tre serie sulla stessa postazione prima di ruotare; completate ripetizioni o tenuta, recupera fino al segnale.\n• P1 — Ring row: 6–8 ripetizioni, discesa controllata di 3 s. Più verticali per facilitare, più orizzontali per aumentare la difficoltà. Breve fermo in chiusura; circa due ripetizioni di margine.\n• P2 — Piegamenti su rialzo + scrollate in pike: 5–6 piegamenti con discesa di 3 s, poi 3–4 scrollate in pike nello stesso lavoro. Piegamenti: corpo allineato, gomiti vicini al corpo; rialzo più alto per facilitare, più basso per aumentare. Scrollate: piedi a terra, gomiti distesi, spingi il pavimento e solleva il corpo solo con le spalle.\n• P3 — Stacco rumeno una gamba: 3–4 ripetizioni per lato, discesa di 2–3 s, mano al muro se serve; manubrio leggero solo se stabile. Alternativa: stacco rumeno con manubri a due gambe, 8–10 ripetizioni. Schiena lunga, bacino indietro.\n• P4 — Appoggio e compressione: appoggio alle parallele 10–20 s, piedi assistiti se necessario; tuck L-sit 15–20 s per chi lo controlla. Gomiti distesi e spinta verso il basso.\nTimer: 10 s preparati una sola volta; per postazione 40 s lavoro / 40 s recupero due volte, poi 40 s lavoro / 60 s cambio. Anche dopo la quarta postazione sono previsti 60 s. Rotazione P1 → P2 → P3 → P4 → P1."
+        "seconds": 480,
+        "title": "Forza — spiegazione e prove, 8′",
+        "target": "Tre coppie e un terzetto. Ogni postazione ha tre posti, così anche il terzetto lavora tutto insieme, senza turni. Assegna la variante dopo le prime prove, secondo controllo e capacità. Tre serie sulla stessa postazione prima di ruotare; completate ripetizioni o tenuta, recupera fino al segnale.\n• P1 — Ring row: 6–8 ripetizioni, discesa controllata di 3 s. Più verticali per facilitare, più orizzontali per aumentare la difficoltà. Breve fermo in chiusura; circa due ripetizioni di margine.\n• P2 — Piegamenti su rialzo: 5–8 ripetizioni, discesa di 3 s. Corpo allineato come nell'hollow, gomiti vicini al corpo. Plyobox grande per facilitare, piccolo per aumentare; chi ha bisogno di più aiuto lavora con le mani al muro. A terra solo chi chiude 8 ripetizioni pulite sul plyobox piccolo.\n• P3 — Hollow: hollow raccolto 15–25 s con la zona lombare a terra; gambe più distese solo se la schiena resta giù. Alternativa: dead bug, 3–4 per lato.\n• P4 — Gambe: split squat 4–5 per lato, discesa lenta; manubri leggeri per chi lo controlla. Chi non è stabile: mano al muro e discesa ridotta, oppure squat al plyobox 8–10. Non accelerare per completare le ripetizioni.\nTimer: 10 s preparati una sola volta; per postazione 40 s lavoro / 40 s recupero due volte, poi 40 s lavoro / 60 s cambio. Anche dopo la quarta postazione sono previsti 60 s. Tre posti per postazione: i tre anelli; tre plyobox contro il muro per i piegamenti, i due grandi e uno piccolo; tre posti a terra per l'hollow; il quarto plyobox e i manubri per le gambe."
       },
       {
         "type": "free",
@@ -70,20 +70,20 @@
         "title": "Forza — 4 postazioni × 3 serie",
         "groups": [
           {
-            "size": 1,
+            "size": 3,
             "exercise": "Ring row"
           },
           {
-            "size": 1,
-            "exercise": "Piegamenti su rialzo + scrollate in pike"
+            "size": 2,
+            "exercise": "Piegamenti su rialzo"
           },
           {
-            "size": 1,
-            "exercise": "Stacco rumeno una gamba / a due gambe"
+            "size": 2,
+            "exercise": "Hollow raccolto / dead bug"
           },
           {
-            "size": 1,
-            "exercise": "Appoggio parallele / tuck L-sit"
+            "size": 2,
+            "exercise": "Split squat / squat al box"
           }
         ]
       },
@@ -96,13 +96,13 @@
         "type": "free",
         "seconds": 300,
         "title": "Una piccola conquista — prove personali",
-        "target": "Ognuno sceglie con il coach una skill: verticale, nella variante della prima parte, oppure appoggio/tuck L-sit. Due prove brevi, con recupero tra i tentativi. In quattro il coach osserva ciascuno per circa un minuto e assegna una sola correzione concreta: spinta del pavimento, gomiti distesi o spalle lontane dalle orecchie in appoggio. Cerca più controllo nella stessa variante."
+        "target": "Due prove brevi, con recupero tra i tentativi: verticale nella variante della prima parte oppure piegamenti nella variante della postazione. Ognuno al proprio posto, senza turni; quando i quattro plyobox sono occupati si lavora a terra o al muro. Il coach passa da tutti e assegna una sola correzione concreta: spinta del pavimento e gomiti distesi nella verticale; corpo allineato e discesa lenta nei piegamenti. Cerca più controllo nella stessa variante."
       },
       {
         "type": "free",
-        "seconds": 120,
+        "seconds": 60,
         "title": "Finale — ripasso del flow",
-        "target": "Stesso flow del 25 novembre: chi non c'era lo impara ora. Mostra una sequenza breve: Dalla quadrupedia, porta il bacino verso i talloni mantenendo le mani ferme e il dorso dei piedi appoggiato, ritorna, appoggia l'avampiede e vai a cane a faccia in giù. Da in piedi, affondo dietro, stendi la gamba avanti e con le mani premi sulla coscia, torna su e cambia gamba. Da quadrupedia sui pugni, stendi il dorso della mano e fletti il gomito il necessario per sentire lo stretch dell'avambraccio, ritorna e una mano dietro l'altra scivoli giù fino a toccare con la spalla. Ritorna e ripeti tutto dall'altro lato. Due table taps seguiti da un active table: spalle retratte."
+        "target": "Ripasso rapido del flow del 25 novembre. Mostra una sequenza breve: Dalla quadrupedia, porta il bacino verso i talloni mantenendo le mani ferme e il dorso dei piedi appoggiato, ritorna, appoggia l'avampiede e vai a cane a faccia in giù. Da in piedi, affondo dietro, stendi la gamba avanti e con le mani premi sulla coscia, torna su e cambia gamba. Da quadrupedia sui pugni, stendi il dorso della mano e fletti il gomito il necessario per sentire lo stretch dell'avambraccio, ritorna e una mano dietro l'altra scivoli giù fino a toccare con la spalla. Ritorna e ripeti tutto dall'altro lato. Due table taps seguiti da un active table: spalle retratte."
       },
       {
         "type": "free",

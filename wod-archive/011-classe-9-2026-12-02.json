@@ -1,0 +1,161 @@
+{
+  "metadata": {
+    "sequence": 11,
+    "status": "planned",
+    "planned_for": "2026-12-02",
+    "performed_on": null,
+    "source": "Proposta per mercoledì 2 dicembre con 9 partecipanti, senza alternanze come chiesto dal coach; da confermare con il coach",
+    "coach_feedback": null,
+    "attendance_variants": {
+      "8": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "9": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "10": [
+        3,
+        3,
+        2,
+        2
+      ]
+    },
+    "progression_note": "Stessa struttura delle lezioni 8–10: verticale scalabile, quattro postazioni da tre serie 40/40, prove personali e flow di mobilità. Il 30 novembre il coach ha riferito che il gruppo di quella sera non chiude ancora i piegamenti completi: i piegamenti restano su rialzo con discesa di 3 s e le scrollate in pike passano nella verticale. Hollow al posto di appoggio/tuck L-sit dopo tre lezioni consecutive, per lavorare sulla linea del corpo che serve a piegamenti e verticale. Split squat dopo lo stacco su una gamba della lezione 10. Svolgimento della lezione 10 da confermare; nessun risultato individuale presunto.",
+    "coach_notes": [
+      "Nove partecipanti: tre coppie e un terzetto, tre serie per postazione. Su richiesta del coach nessuna alternanza: ogni postazione ha tre posti e il terzetto lavora tutto insieme. Con 8 presenti: participants 8 e size 2 al primo gruppo; con 10: size 3 anche al secondo.",
+      "Verticale tutti insieme, ciascuno al proprio posto: pike a terra, quattro plyobox per i piedi rialzati, muro per i kick-up. A ogni prova il coach segue due o tre persone diverse.",
+      "Blocco centrale 25 minuti e 30 secondi: 8 minuti di spiegazione, 10 s preparati, 12 serie da 40 s, 8 recuperi da 40 s, 4 cambi da 60 s.",
+      "Attrezzi: i tre anelli in P1; tre plyobox contro il muro in P2 (i due grandi e uno piccolo), il muro per chi ha bisogno di più aiuto; tre posti a terra in P3; il quarto plyobox e i manubri in P4.",
+      "Preferita a cinque postazioni da due posti (quattro coppie e un singolo), che richiederebbero un quinto esercizio e 4 minuti e 20 secondi in più nel blocco centrale.",
+      "Flow del 25 novembre con dimostrazione ridotta a 60 s, testo del coach conservato.",
+      "Totale 54 minuti e 50 secondi."
+    ]
+  },
+  "class_lesson": {
+    "participants": 9,
+    "title": "Calisthenics — linea del corpo — 2 dicembre 2026",
+    "blocks": [
+      {
+        "type": "interval",
+        "rounds": 2,
+        "work": 20,
+        "rest": 10,
+        "title": "Riscaldamento — 6′",
+        "exercises": [
+          "Mobilità polsi",
+          "Mobilità spalle",
+          "Scapular push-up",
+          "Squat",
+          "Affondi alternati",
+          "Quadrupedia ↔ pike"
+        ]
+      },
+      {
+        "type": "free",
+        "seconds": 120,
+        "title": "Verticale — spiegazione e prove",
+        "target": "Tutti insieme, ciascuno al proprio posto: nessun turno. Pike a terra per il primo approccio; piedi su plyobox (quattro posti) se la posizione è controllabile. In pike fai 3–4 scrollate a gomiti distesi, spingendo il pavimento e sollevando il corpo solo con le spalle, poi resta in tenuta. Chi ha esperienza fa 1–2 kick-up al muro con discesa controllata. Assegna i posti."
+      },
+      {
+        "type": "free",
+        "seconds": 10,
+        "title": "Preparati"
+      },
+      {
+        "type": "interval",
+        "rounds": 4,
+        "work": 30,
+        "rest": 60,
+        "title": "Verticale — quattro prove",
+        "exercises": [
+          "Pike: 3–4 scrollate + tenuta 10–15 s, oppure 1–2 kick-up controllati"
+        ],
+        "target": "Tutti insieme, ciascuno al proprio posto: una prova breve nei 30 s, poi 60 s di recupero. Non serve mantenere la posizione per tutto il tempo. A ogni prova il coach segue da vicino due o tre persone diverse: in quattro prove vede tutti e dà una correzione a testa. Passa alla variante successiva solo se la precedente è controllata."
+      },
+      {
+        "type": "free",
+        "seconds": 480,
+        "title": "Forza — spiegazione e prove, 8′",
+        "target": "Tre coppie e un terzetto. Ogni postazione ha tre posti, così anche il terzetto lavora tutto insieme, senza turni. Assegna la variante dopo le prime prove, secondo controllo e capacità. Tre serie sulla stessa postazione prima di ruotare; completate ripetizioni o tenuta, recupera fino al segnale.\n• P1 — Ring row: 6–8 ripetizioni, discesa controllata di 3 s. Più verticali per facilitare, più orizzontali per aumentare la difficoltà. Breve fermo in chiusura; circa due ripetizioni di margine.\n• P2 — Piegamenti su rialzo: 5–8 ripetizioni, discesa di 3 s. Corpo allineato come nell'hollow, gomiti vicini al corpo. Plyobox grande per facilitare, piccolo per aumentare; chi ha bisogno di più aiuto lavora con le mani al muro. A terra solo chi chiude 8 ripetizioni pulite sul plyobox piccolo.\n• P3 — Hollow: hollow raccolto 15–25 s con la zona lombare a terra; gambe più distese solo se la schiena resta giù. Alternativa: dead bug, 3–4 per lato.\n• P4 — Gambe: split squat 4–5 per lato, discesa lenta; manubri leggeri per chi lo controlla. Chi non è stabile: mano al muro e discesa ridotta, oppure squat al plyobox 8–10. Non accelerare per completare le ripetizioni.\nTimer: 10 s preparati una sola volta; per postazione 40 s lavoro / 40 s recupero due volte, poi 40 s lavoro / 60 s cambio. Anche dopo la quarta postazione sono previsti 60 s. Tre posti per postazione: i tre anelli; tre plyobox contro il muro per i piegamenti, i due grandi e uno piccolo; tre posti a terra per l'hollow; il quarto plyobox e i manubri per le gambe."
+      },
+      {
+        "type": "free",
+        "seconds": 10,
+        "title": "Preparati"
+      },
+      {
+        "type": "groups",
+        "sets": 3,
+        "work": 40,
+        "rest": 40,
+        "change_time": 60,
+        "title": "Forza — 4 postazioni × 3 serie",
+        "groups": [
+          {
+            "size": 3,
+            "exercise": "Ring row"
+          },
+          {
+            "size": 2,
+            "exercise": "Piegamenti su rialzo"
+          },
+          {
+            "size": 2,
+            "exercise": "Hollow raccolto / dead bug"
+          },
+          {
+            "size": 2,
+            "exercise": "Split squat / squat al box"
+          }
+        ]
+      },
+      {
+        "type": "free",
+        "seconds": 60,
+        "title": "Cambio finale — prepara le prove personali"
+      },
+      {
+        "type": "free",
+        "seconds": 300,
+        "title": "Una piccola conquista — prove personali",
+        "target": "Due prove brevi, con recupero tra i tentativi: verticale nella variante della prima parte oppure piegamenti nella variante della postazione. Ognuno al proprio posto, senza turni; quando i quattro plyobox sono occupati si lavora a terra o al muro. Il coach passa da tutti e assegna una sola correzione concreta: spinta del pavimento e gomiti distesi nella verticale; corpo allineato e discesa lenta nei piegamenti. Cerca più controllo nella stessa variante."
+      },
+      {
+        "type": "free",
+        "seconds": 60,
+        "title": "Finale — ripasso del flow",
+        "target": "Ripasso rapido del flow del 25 novembre. Mostra una sequenza breve: Dalla quadrupedia, porta il bacino verso i talloni mantenendo le mani ferme e il dorso dei piedi appoggiato, ritorna, appoggia l'avampiede e vai a cane a faccia in giù. Da in piedi, affondo dietro, stendi la gamba avanti e con le mani premi sulla coscia, torna su e cambia gamba. Da quadrupedia sui pugni, stendi il dorso della mano e fletti il gomito il necessario per sentire lo stretch dell'avambraccio, ritorna e una mano dietro l'altra scivoli giù fino a toccare con la spalla. Ritorna e ripeti tutto dall'altro lato. Due table taps seguiti da un active table: spalle retratte."
+      },
+      {
+        "type": "free",
+        "seconds": 10,
+        "title": "Preparati"
+      },
+      {
+        "type": "interval",
+        "rounds": 3,
+        "work": 20,
+        "rest": 10,
+        "title": "Flow tutti insieme",
+        "exercises": [
+          "1. Bacino ai talloni + cane a faccia in giù",
+          "2. Affondo dietro + stretch gamba avanti",
+          "3. Piegamento sui polsi + Rotazione toracica (braccio sotto)",
+          "4. Table taps + Tavolino attivo (bacino su e spalle extra-ruotate)"
+        ]
+      },
+      {
+        "type": "free",
+        "seconds": 180,
+        "title": "Defaticamento — 3′",
+        "target": "Camminata, mobilità toracica e delle anche, respirazione tranquilla."
+      }
+    ]
+  }
+}
