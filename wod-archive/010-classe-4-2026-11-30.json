@@ -1,9 +1,10 @@
 {
   "metadata": {
     "sequence": 10,
-    "status": "planned",
+    "status": "completed",
     "planned_for": "2026-11-30",
-    "performed_on": null,
+    "performed_on": "2026-11-30",
+    "date_note": "Svolgimento confermato il 2026-12-02; presenze effettive e feedback non comunicati.",
     "source": "Proposta per la classe di stasera con 4 partecipanti; da confermare con il coach",
     "coach_feedback": null,
     "attendance_variants": {

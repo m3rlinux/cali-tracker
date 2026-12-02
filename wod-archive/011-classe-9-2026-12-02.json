@@ -26,15 +26,15 @@
         2
       ]
     },
-    "progression_note": "Stessa struttura delle lezioni 8–10: verticale scalabile, quattro postazioni da tre serie 40/40, prove personali e flow di mobilità. Il 30 novembre il coach ha riferito che il gruppo di quella sera non chiude ancora i piegamenti completi: i piegamenti restano su rialzo con discesa di 3 s e le scrollate in pike passano nella verticale. Hollow al posto di appoggio/tuck L-sit dopo tre lezioni consecutive, per lavorare sulla linea del corpo che serve a piegamenti e verticale. Split squat dopo lo stacco su una gamba della lezione 10. Svolgimento della lezione 10 da confermare; nessun risultato individuale presunto.",
+    "progression_note": "Stessa struttura delle lezioni 8–10: verticale scalabile, quattro postazioni da tre serie 40/40, prove personali e flow di mobilità. Il 30 novembre il coach ha riferito che il gruppo di quella sera non chiude ancora i piegamenti completi: i piegamenti restano su rialzo con discesa di 3 s e le scrollate in pike passano nella verticale. Hollow al posto di appoggio/tuck L-sit dopo tre lezioni consecutive, per lavorare sulla linea del corpo che serve a piegamenti e verticale. Split squat dopo lo stacco su una gamba della lezione 10. Lezione 10 svolta il 2026-11-30, presenze e feedback non comunicati; nessun risultato individuale presunto.",
     "coach_notes": [
       "Nove partecipanti: tre coppie e un terzetto, tre serie per postazione. Su richiesta del coach nessuna alternanza: ogni postazione ha tre posti e il terzetto lavora tutto insieme. Con 8 presenti: participants 8 e size 2 al primo gruppo; con 10: size 3 anche al secondo.",
       "Verticale tutti insieme, ciascuno al proprio posto: pike a terra, quattro plyobox per i piedi rialzati, muro per i kick-up. A ogni prova il coach segue due o tre persone diverse.",
       "Blocco centrale 25 minuti e 30 secondi: 8 minuti di spiegazione, 10 s preparati, 12 serie da 40 s, 8 recuperi da 40 s, 4 cambi da 60 s.",
       "Attrezzi: i tre anelli in P1; tre plyobox contro il muro in P2 (i due grandi e uno piccolo), il muro per chi ha bisogno di più aiuto; tre posti a terra in P3; il quarto plyobox e i manubri in P4.",
       "Preferita a cinque postazioni da due posti (quattro coppie e un singolo), che richiederebbero un quinto esercizio e 4 minuti e 20 secondi in più nel blocco centrale.",
-      "Flow del 25 novembre con dimostrazione ridotta a 60 s, testo del coach conservato.",
-      "Totale 54 minuti e 50 secondi."
+      "Flow nuovo indicato dal coach il 2 dicembre: tre esercizi combinati da squat profondo; side jump e passo sotto nella direzione del salto della scimmia. Dimostrazione e prove 2′, poi 3 giri da 60/30: tempi e nomi in inglese degli esercizi modificati dal coach in wod.json.",
+      "Totale 63 minuti e 20 secondi."
     ]
   },
   "class_lesson": {
@@ -128,9 +128,9 @@
       },
       {
         "type": "free",
-        "seconds": 60,
-        "title": "Finale — ripasso del flow",
-        "target": "Ripasso rapido del flow del 25 novembre. Mostra una sequenza breve: Dalla quadrupedia, porta il bacino verso i talloni mantenendo le mani ferme e il dorso dei piedi appoggiato, ritorna, appoggia l'avampiede e vai a cane a faccia in giù. Da in piedi, affondo dietro, stendi la gamba avanti e con le mani premi sulla coscia, torna su e cambia gamba. Da quadrupedia sui pugni, stendi il dorso della mano e fletti il gomito il necessario per sentire lo stretch dell'avambraccio, ritorna e una mano dietro l'altra scivoli giù fino a toccare con la spalla. Ritorna e ripeti tutto dall'altro lato. Due table taps seguiti da un active table: spalle retratte."
+        "seconds": 120,
+        "title": "Finale — dimostrazione e prove del flow",
+        "target": "Mostra il flow e fallo provare: tre esercizi combinati, partenza da squat profondo. 1. Salto laterale della scimmia con una mano. 2. Crawl stair push-up + side jump. 3. Passo sotto + table. Side jump e passo sotto vanno nella stessa direzione del salto della scimmia."
       },
       {
         "type": "free",
@@ -140,15 +140,15 @@
       {
         "type": "interval",
         "rounds": 3,
-        "work": 20,
-        "rest": 10,
+        "work": 60,
+        "rest": 30,
         "title": "Flow tutti insieme",
         "exercises": [
-          "1. Bacino ai talloni + cane a faccia in giù",
-          "2. Affondo dietro + stretch gamba avanti",
-          "3. Piegamento sui polsi + Rotazione toracica (braccio sotto)",
-          "4. Table taps + Tavolino attivo (bacino su e spalle extra-ruotate)"
-        ]
+          "1. One-arm monkey side jump",
+          "2. Crawl stair push-up + side jump",
+          "3. Under switch + table"
+        ],
+        "target": "Partenza da squat profondo. Side jump e passo sotto nella stessa direzione del salto della scimmia."
       },
       {
         "type": "free",

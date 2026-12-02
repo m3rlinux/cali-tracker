@@ -100,9 +100,9 @@
       },
       {
         "type": "free",
-        "seconds": 60,
-        "title": "Finale — ripasso del flow",
-        "target": "Ripasso rapido del flow del 25 novembre. Mostra una sequenza breve: Dalla quadrupedia, porta il bacino verso i talloni mantenendo le mani ferme e il dorso dei piedi appoggiato, ritorna, appoggia l'avampiede e vai a cane a faccia in giù. Da in piedi, affondo dietro, stendi la gamba avanti e con le mani premi sulla coscia, torna su e cambia gamba. Da quadrupedia sui pugni, stendi il dorso della mano e fletti il gomito il necessario per sentire lo stretch dell'avambraccio, ritorna e una mano dietro l'altra scivoli giù fino a toccare con la spalla. Ritorna e ripeti tutto dall'altro lato. Due table taps seguiti da un active table: spalle retratte."
+        "seconds": 120,
+        "title": "Finale — dimostrazione e prove del flow",
+        "target": "Mostra il flow e fallo provare: tre esercizi combinati, partenza da squat profondo. 1. Salto laterale della scimmia con una mano. 2. Crawl stair push-up + side jump. 3. Passo sotto + table. Side jump e passo sotto vanno nella stessa direzione del salto della scimmia."
       },
       {
         "type": "free",
@@ -112,15 +112,15 @@
       {
         "type": "interval",
         "rounds": 3,
-        "work": 20,
-        "rest": 10,
+        "work": 60,
+        "rest": 30,
         "title": "Flow tutti insieme",
         "exercises": [
-          "1. Bacino ai talloni + cane a faccia in giù",
-          "2. Affondo dietro + stretch gamba avanti",
-          "3. Piegamento sui polsi + Rotazione toracica (braccio sotto)",
-          "4. Table taps + Tavolino attivo (bacino su e spalle extra-ruotate)"
-        ]
+          "1. One-arm monkey side jump",
+          "2. Crawl stair push-up + side jump",
+          "3. Under switch + table"
+        ],
+        "target": "Partenza da squat profondo. Side jump e passo sotto nella stessa direzione del salto della scimmia."
       },
       {
         "type": "free",
