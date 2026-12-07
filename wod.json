@@ -10,8 +10,8 @@
   "force_values": true,
   "circuit_rounds": 1,
   "class_lesson": {
-    "participants": 9,
-    "title": "Calisthenics — linea del corpo — 2 dicembre 2026",
+    "participants": 6,
+    "title": "Calisthenics — linea del corpo — 7 dicembre 2026",
     "blocks": [
       {
         "type": "interval",
@@ -52,9 +52,9 @@
       },
       {
         "type": "free",
-        "seconds": 480,
-        "title": "Forza — spiegazione e prove, 8′",
-        "target": "Tre coppie e un terzetto. Ogni postazione ha tre posti, così anche il terzetto lavora tutto insieme, senza turni. Assegna la variante dopo le prime prove, secondo controllo e capacità. Tre serie sulla stessa postazione prima di ruotare; completate ripetizioni o tenuta, recupera fino al segnale.\n• P1 — Ring row: 6–8 ripetizioni, discesa controllata di 3 s. Più verticali per facilitare, più orizzontali per aumentare la difficoltà. Breve fermo in chiusura; circa due ripetizioni di margine.\n• P2 — Piegamenti su rialzo: 5–8 ripetizioni, discesa di 3 s. Corpo allineato come nell'hollow, gomiti vicini al corpo. Plyobox grande per facilitare, piccolo per aumentare; chi ha bisogno di più aiuto lavora con le mani al muro. A terra solo chi chiude 8 ripetizioni pulite sul plyobox piccolo.\n• P3 — Hollow: hollow raccolto 15–25 s con la zona lombare a terra; gambe più distese solo se la schiena resta giù. Alternativa: dead bug, 3–4 per lato.\n• P4 — Gambe: split squat 4–5 per lato, discesa lenta; manubri leggeri per chi lo controlla. Chi non è stabile: mano al muro e discesa ridotta, oppure squat al plyobox 8–10. Non accelerare per completare le ripetizioni.\nTimer: 10 s preparati una sola volta; per postazione 40 s lavoro / 40 s recupero due volte, poi 40 s lavoro / 60 s cambio. Anche dopo la quarta postazione sono previsti 60 s. Tre posti per postazione: i tre anelli; tre plyobox contro il muro per i piegamenti, i due grandi e uno piccolo; tre posti a terra per l'hollow; il quarto plyobox e i manubri per le gambe."
+        "seconds": 300,
+        "title": "Forza — spiegazione e prove, 5′",
+        "target": "Due coppie e due singoli: gruppi 2+2+1+1. Due posti per postazione; tutti lavorano contemporaneamente, senza turni. Assegna la variante dopo le prime prove, secondo controllo e capacità. Tre serie sulla stessa postazione prima di ruotare; completate ripetizioni o tenuta, recupera fino al segnale.\n• P1 — Ring row: 6–8 ripetizioni, discesa controllata di 3 s. Più verticali per facilitare, più orizzontali per aumentare la difficoltà. Breve fermo in chiusura; circa due ripetizioni di margine.\n• P2 — Piegamenti su rialzo: 5–8 ripetizioni, discesa di 3 s. Corpo allineato come nell'hollow, gomiti vicini al corpo. Plyobox grande per facilitare, piccolo per aumentare; chi ha bisogno di più aiuto lavora con le mani al muro. A terra solo chi chiude 8 ripetizioni pulite sul plyobox piccolo.\n• P3 — Dead bug solo gambe: alterna le estensioni mantenendo la zona lombare a terra e respirando regolarmente. Negli ultimi secondi, se serve, passa alla tenuta raccolta con piedi sollevati per arrivare fino a 40 s totali. Mantieni il controllo; interrompi prima se la zona lombare si solleva.\n• P4 — Gambe: split squat 4–5 per lato, discesa lenta; manubri leggeri per chi lo controlla. Chi non è stabile: mano al muro e discesa ridotta, oppure squat al plyobox 8–10. Non accelerare per completare le ripetizioni.\nTimer: 10 s preparati una sola volta; per postazione 40 s lavoro / 40 s recupero due volte, poi 40 s lavoro / 60 s cambio. Anche dopo la quarta postazione sono previsti 60 s. Due posti per postazione: due set anelli/TRX per il rematore, due rialzi stabili per i piegamenti, due tappetini per il dead bug e spazio/manubri per le gambe."
       },
       {
         "type": "free",
@@ -70,7 +70,7 @@
         "title": "Forza — 4 postazioni × 3 serie",
         "groups": [
           {
-            "size": 3,
+            "size": 2,
             "exercise": "Ring row"
           },
           {
@@ -78,11 +78,11 @@
             "exercise": "Piegamenti su rialzo"
           },
           {
-            "size": 2,
-            "exercise": "Hollow raccolto / dead bug"
+            "size": 1,
+            "exercise": "Dead bug solo gambe → tenuta raccolta finale, fino a 40″ totali"
           },
           {
-            "size": 2,
+            "size": 1,
             "exercise": "Split squat / squat al box"
           }
         ]
@@ -90,19 +90,13 @@
       {
         "type": "free",
         "seconds": 60,
-        "title": "Cambio finale — prepara le prove personali"
-      },
-      {
-        "type": "free",
-        "seconds": 300,
-        "title": "Una piccola conquista — prove personali",
-        "target": "Due prove brevi, con recupero tra i tentativi: verticale nella variante della prima parte oppure piegamenti nella variante della postazione. Ognuno al proprio posto, senza turni; quando i quattro plyobox sono occupati si lavora a terra o al muro. Il coach passa da tutti e assegna una sola correzione concreta: spinta del pavimento e gomiti distesi nella verticale; corpo allineato e discesa lenta nei piegamenti. Cerca più controllo nella stessa variante."
+        "title": "Cambio finale — preparazione flow"
       },
       {
         "type": "free",
         "seconds": 120,
         "title": "Finale — dimostrazione e prove del flow",
-        "target": "Mostra il flow e fallo provare: tre esercizi combinati, partenza da squat profondo. 1. Salto laterale della scimmia con una mano. 2. Crawl stair push-up + side jump. 3. Passo sotto + table. Side jump e passo sotto vanno nella stessa direzione del salto della scimmia."
+        "target": "Mostra il flow e fallo provare: tre esercizi combinati, partenza da squat profondo. 1. One-arm monkey side jump. 2. Crawl stair push-up + side jump. 3. Under switch + table. Side jump e under switch vanno nella stessa direzione del monkey side jump."
       },
       {
         "type": "free",
@@ -120,7 +114,7 @@
           "2. Crawl stair push-up + side jump",
           "3. Under switch + table"
         ],
-        "target": "Partenza da squat profondo. Side jump e passo sotto nella stessa direzione del salto della scimmia."
+        "target": "Partenza da squat profondo. Side jump e under switch nella stessa direzione del monkey side jump."
       },
       {
         "type": "free",

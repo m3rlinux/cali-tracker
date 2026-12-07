@@ -23,6 +23,8 @@ Questo archivio conserva le **scalette Classe** nell'ordine in cui sono state cr
 
 | 11 | [Linea del corpo, 9 partecipanti](011-classe-9-2026-12-02.json) | Prevista per 2026-12-02; svolgimento da confermare | Tre coppie e un terzetto, quattro postazioni da tre posti: nessuna alternanza, come chiesto dal coach. Verticale tutti insieme, ciascuno al proprio posto, con 3–4 scrollate in pike e tenuta. Ring row sui tre anelli, piegamenti su plyobox con discesa di 3 s, hollow raccolto/dead bug al posto di appoggio/tuck L-sit, split squat/squat al box; tre serie 40/40, cambio 60 s, briefing 8′. Prove personali su verticale o piegamenti; flow nuovo del coach: one-arm monkey side jump, crawl stair push-up + side jump, under switch + table, 3 giri da 60/30. Totale 63′20″. Nessun progresso individuale presunto. |
 
+| 12 | [Linea del corpo, 6 partecipanti](012-classe-6-2026-12-07.json) | Prevista per 2026-12-07; svolgimento da confermare | Ripresa della lezione 11 con gruppi 2+2+1+1. Ring row, piegamenti, dead bug solo gambe con tenuta raccolta finale fino a 40 s, split squat. Briefing forza 5 minuti, senza prove personali; stesso finale monkey side jump, crawl stair push-up e under switch + table, 3 giri 60/30. Totale 55′20″. Nessun progresso individuale presunto. |
+
 ## Quando si progetta una nuova lezione
 
 1. Leggere questo indice e le scalette JSON nell'ordine indicato. Confrontare schemi motori, difficoltà, esercizi, tempi, gruppi e finale; proporre continuità e una variazione gestibile.

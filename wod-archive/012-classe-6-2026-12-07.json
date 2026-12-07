@@ -1,0 +1,132 @@
+{
+  "metadata": {
+    "sequence": 12,
+    "status": "planned",
+    "planned_for": "2026-12-07",
+    "performed_on": null,
+    "source": "Lezione basata sulla precedente e confermata dal coach; sei partecipanti",
+    "coach_feedback": null,
+    "progression_note": "Continuità con la lezione 11: stessa verticale, ring row, piegamenti e split squat; core modificato dal coach in dead bug solo gambe con tenuta raccolta finale. Finale del WOD precedente conservato integralmente. Nessun risultato individuale o svolgimento precedente presunto.",
+    "coach_notes": [
+      "Sei partecipanti, gruppi 2+2+1+1, tutti contemporaneamente.",
+      "Tre serie per postazione: 40 s lavoro / 40 s recupero; il recupero finale è sostituito da 60 s di cambio.",
+      "Spiegazione forza 5 minuti; tolto il blocco di prove personali per conservare tutto il finale.",
+      "Flow invariato: tre esercizi, tre giri 60/30. Totale 55 minuti e 20 secondi."
+    ]
+  },
+  "class_lesson": {
+    "participants": 6,
+    "title": "Calisthenics — linea del corpo — 7 dicembre 2026",
+    "blocks": [
+      {
+        "type": "interval",
+        "rounds": 2,
+        "work": 20,
+        "rest": 10,
+        "title": "Riscaldamento — 6′",
+        "exercises": [
+          "Mobilità polsi",
+          "Mobilità spalle",
+          "Scapular push-up",
+          "Squat",
+          "Affondi alternati",
+          "Quadrupedia ↔ pike"
+        ]
+      },
+      {
+        "type": "free",
+        "seconds": 120,
+        "title": "Verticale — spiegazione e prove",
+        "target": "Tutti insieme, ciascuno al proprio posto: nessun turno. Pike a terra per il primo approccio; piedi su plyobox (quattro posti) se la posizione è controllabile. In pike fai 3–4 scrollate a gomiti distesi, spingendo il pavimento e sollevando il corpo solo con le spalle, poi resta in tenuta. Chi ha esperienza fa 1–2 kick-up al muro con discesa controllata. Assegna i posti."
+      },
+      {
+        "type": "free",
+        "seconds": 10,
+        "title": "Preparati"
+      },
+      {
+        "type": "interval",
+        "rounds": 4,
+        "work": 30,
+        "rest": 60,
+        "title": "Verticale — quattro prove",
+        "exercises": [
+          "Pike: 3–4 scrollate + tenuta 10–15 s, oppure 1–2 kick-up controllati"
+        ],
+        "target": "Tutti insieme, ciascuno al proprio posto: una prova breve nei 30 s, poi 60 s di recupero. Non serve mantenere la posizione per tutto il tempo. A ogni prova il coach segue da vicino due o tre persone diverse: in quattro prove vede tutti e dà una correzione a testa. Passa alla variante successiva solo se la precedente è controllata."
+      },
+      {
+        "type": "free",
+        "seconds": 300,
+        "title": "Forza — spiegazione e prove, 5′",
+        "target": "Due coppie e due singoli: gruppi 2+2+1+1. Due posti per postazione; tutti lavorano contemporaneamente, senza turni. Assegna la variante dopo le prime prove, secondo controllo e capacità. Tre serie sulla stessa postazione prima di ruotare; completate ripetizioni o tenuta, recupera fino al segnale.\n• P1 — Ring row: 6–8 ripetizioni, discesa controllata di 3 s. Più verticali per facilitare, più orizzontali per aumentare la difficoltà. Breve fermo in chiusura; circa due ripetizioni di margine.\n• P2 — Piegamenti su rialzo: 5–8 ripetizioni, discesa di 3 s. Corpo allineato come nell'hollow, gomiti vicini al corpo. Plyobox grande per facilitare, piccolo per aumentare; chi ha bisogno di più aiuto lavora con le mani al muro. A terra solo chi chiude 8 ripetizioni pulite sul plyobox piccolo.\n• P3 — Dead bug solo gambe: alterna le estensioni mantenendo la zona lombare a terra e respirando regolarmente. Negli ultimi secondi, se serve, passa alla tenuta raccolta con piedi sollevati per arrivare fino a 40 s totali. Mantieni il controllo; interrompi prima se la zona lombare si solleva.\n• P4 — Gambe: split squat 4–5 per lato, discesa lenta; manubri leggeri per chi lo controlla. Chi non è stabile: mano al muro e discesa ridotta, oppure squat al plyobox 8–10. Non accelerare per completare le ripetizioni.\nTimer: 10 s preparati una sola volta; per postazione 40 s lavoro / 40 s recupero due volte, poi 40 s lavoro / 60 s cambio. Anche dopo la quarta postazione sono previsti 60 s. Due posti per postazione: due set anelli/TRX per il rematore, due rialzi stabili per i piegamenti, due tappetini per il dead bug e spazio/manubri per le gambe."
+      },
+      {
+        "type": "free",
+        "seconds": 10,
+        "title": "Preparati"
+      },
+      {
+        "type": "groups",
+        "sets": 3,
+        "work": 40,
+        "rest": 40,
+        "change_time": 60,
+        "title": "Forza — 4 postazioni × 3 serie",
+        "groups": [
+          {
+            "size": 2,
+            "exercise": "Ring row"
+          },
+          {
+            "size": 2,
+            "exercise": "Piegamenti su rialzo"
+          },
+          {
+            "size": 1,
+            "exercise": "Dead bug solo gambe → tenuta raccolta finale, fino a 40″ totali"
+          },
+          {
+            "size": 1,
+            "exercise": "Split squat / squat al box"
+          }
+        ]
+      },
+      {
+        "type": "free",
+        "seconds": 60,
+        "title": "Cambio finale — preparazione flow"
+      },
+      {
+        "type": "free",
+        "seconds": 120,
+        "title": "Finale — dimostrazione e prove del flow",
+        "target": "Mostra il flow e fallo provare: tre esercizi combinati, partenza da squat profondo. 1. One-arm monkey side jump. 2. Crawl stair push-up + side jump. 3. Under switch + table. Side jump e under switch vanno nella stessa direzione del monkey side jump."
+      },
+      {
+        "type": "free",
+        "seconds": 10,
+        "title": "Preparati"
+      },
+      {
+        "type": "interval",
+        "rounds": 3,
+        "work": 60,
+        "rest": 30,
+        "title": "Flow tutti insieme",
+        "exercises": [
+          "1. One-arm monkey side jump",
+          "2. Crawl stair push-up + side jump",
+          "3. Under switch + table"
+        ],
+        "target": "Partenza da squat profondo. Side jump e under switch nella stessa direzione del monkey side jump."
+      },
+      {
+        "type": "free",
+        "seconds": 180,
+        "title": "Defaticamento — 3′",
+        "target": "Camminata, mobilità toracica e delle anche, respirazione tranquilla."
+      }
+    ]
+  }
+}
