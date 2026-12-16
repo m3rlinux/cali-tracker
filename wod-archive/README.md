@@ -25,6 +25,10 @@ Questo archivio conserva le **scalette Classe** nell'ordine in cui sono state cr
 
 | 12 | [Linea del corpo, 6 partecipanti](012-classe-6-2026-12-07.json) | Prevista per 2026-12-07; svolgimento da confermare | Ripresa della lezione 11 con gruppi 2+2+1+1. Ring row, piegamenti, dead bug solo gambe con tenuta raccolta finale fino a 40 s, split squat. Briefing forza 5 minuti, senza prove personali; stesso finale monkey side jump, crawl stair push-up e under switch + table, 3 giri 60/30. Totale 55′20″. Nessun progresso individuale presunto. |
 
+| 13 | [EMOM a coppie, 6 partecipanti](013-classe-6-2026-12-14.json) | Prevista per 2026-12-14; svolgimento da confermare | Copia del WOD attivo prima della nuova lezione: EMOM a coppie, trazioni, piegamenti, pistol e appoggi. Finale affondo indietro → plank → ritorno. Nessun risultato individuale presunto. |
+
+| 14 | [Doppie e tenute, 7 partecipanti](014-classe-7-2026-12-16.json) | Prevista per 2026-12-16; svolgimento da confermare | Warm-up 2 × 20/10; verticale; quattro postazioni da 4′ con doppie e tuck L-sit 10″, recupero/cambio 1′. Gruppi 2+2+2+1. Finisher identico al WOD del 14 dicembre. Totale 43′. |
+
 ## Quando si progetta una nuova lezione
 
 1. Leggere questo indice e le scalette JSON nell'ordine indicato. Confrontare schemi motori, difficoltà, esercizi, tempi, gruppi e finale; proporre continuità e una variazione gestibile.

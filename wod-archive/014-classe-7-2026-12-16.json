@@ -1,0 +1,129 @@
+{
+  "metadata": {
+    "sequence": 14,
+    "status": "planned",
+    "planned_for": "2026-12-16",
+    "performed_on": null,
+    "source": "Lezione concordata con il coach: sette partecipanti",
+    "coach_feedback": null,
+    "progression_note": "Ripresa della lezione EMOM del 14 dicembre: stessi schemi di tirata, spinta, pistol e appoggio. Passaggio a quattro finestre di densità da 4 minuti: doppie pulite e tuck L-sit da 10 secondi, recuperi individuali. Nessun progresso personale presunto.",
+    "coach_notes": [
+      "Gruppi 2+2+2+1, 4 minuti per postazione e 1 minuto di recupero/cambio, anche dopo l'ultima.",
+      "La singola serie del blocco groups rappresenta la finestra di 4 minuti; le doppie e i recuperi sono autogestiti al suo interno.",
+      "Finisher copiato integralmente dal WOD precedente, senza modifiche.",
+      "Durata totale 43 minuti; margine residuo per correzioni entro una lezione da 50 minuti."
+    ]
+  },
+  "class_lesson": {
+    "participants": 7,
+    "title": "Calisthenics — doppie e tenute in 4′ — 16 dicembre 2026",
+    "blocks": [
+      {
+        "type": "interval",
+        "rounds": 2,
+        "work": 20,
+        "rest": 10,
+        "title": "Riscaldamento — 5′",
+        "exercises": [
+          "Mobilità polsi in quadrupedia",
+          "Scapular push-up",
+          "Quadrupedia → pike",
+          "Squat a corpo libero",
+          "Affondi indietro alternati"
+        ]
+      },
+      {
+        "type": "free",
+        "seconds": 120,
+        "title": "Verticale — spiegazione e prove",
+        "target": "Pike a terra per chi inizia, piedi su rialzo per chi lo controlla. Al muro, kick-up solo per chi sa già rientrare con controllo. Assegna i posti e alterna se il muro è condiviso."
+      },
+      {
+        "type": "free",
+        "seconds": 10,
+        "title": "Preparati"
+      },
+      {
+        "type": "interval",
+        "rounds": 4,
+        "work": 30,
+        "rest": 60,
+        "title": "Verticale — quattro prove",
+        "exercises": [
+          "Pike: 3 scrollate a gomiti distesi + 10–15″ di tenuta; oppure 1–2 kick-up controllati al muro"
+        ],
+        "target": "Completa una prova breve e recupera. Dai una correzione alla volta."
+      },
+      {
+        "type": "free",
+        "seconds": 180,
+        "title": "Forza — spiegazione e prove, 3′",
+        "target": "• Gruppi 2+2+2+1; tutti iniziano e cambiano insieme.\n• 4′ per accumulare doppie pulite; recupero libero indicativo 20–30″, più lungo se serve. Nessun cedimento.\n• Scegli una variante da circa 5–6 ripetizioni pulite da fresco; conta le doppie, senza confronti tra persone.\n• P1: trazioni, 2 ripetizioni con elastico o libere; ring row se la risalita non è controllabile.\n• P2: piegamenti, 2 ripetizioni a terra o su rialzo adatto, entrambe con risalita autonoma.\n• P3: pistol al box, 2 ripetizioni per lato; appoggio se serve o squat al box.\n• P4: tuck L-sit alle parallele, tenute da 10″; piedi leggermente appoggiati per dosare l’aiuto.\n• Con attrezzo unico alternarsi dopo ogni doppia o tenuta. Nei 4′ ognuno gestisce il proprio recupero.\n• Dopo i 4′: 1′ di recupero per cambiare postazione, senza altro tempo aggiunto."
+      },
+      {
+        "type": "free",
+        "seconds": 10,
+        "title": "Preparati"
+      },
+      {
+        "type": "groups",
+        "sets": 1,
+        "work": 240,
+        "rest": 0,
+        "change_time": 60,
+        "title": "Forza — doppie / tenute in 4′",
+        "groups": [
+          {
+            "size": 2,
+            "exercise": "Trazioni / ring row: doppie pulite"
+          },
+          {
+            "size": 2,
+            "exercise": "Piegamenti: doppie pulite"
+          },
+          {
+            "size": 2,
+            "exercise": "Pistol al box: 2 per lato"
+          },
+          {
+            "size": 1,
+            "exercise": "Tuck L-sit alle parallele: 10″"
+          }
+        ]
+      },
+      {
+        "type": "free",
+        "seconds": 60,
+        "title": "Recupero finale — cambio postazione"
+      },
+      {
+        "type": "free",
+        "seconds": 90,
+        "title": "Flow — dimostrazione e prova",
+        "target": "Da in piedi: affondo indietro, torna al centro, mani a terra, un piede alla volta in plank, riporta i piedi avanti e risali. Alterna la gamba dell’affondo a ogni giro. Nessun salto."
+      },
+      {
+        "type": "free",
+        "seconds": 10,
+        "title": "Preparati"
+      },
+      {
+        "type": "interval",
+        "rounds": 3,
+        "work": 40,
+        "rest": 20,
+        "title": "Flow tutti insieme",
+        "exercises": [
+          "Affondo indietro → mani a terra → passo in plank → ritorno in piedi"
+        ],
+        "target": "Alterna lato, a ritmo controllato."
+      },
+      {
+        "type": "free",
+        "seconds": 120,
+        "title": "Defaticamento",
+        "target": "Camminata, mobilità leggera per spalle e anche, respirazione tranquilla."
+      }
+    ]
+  }
+}
